@@ -1,4 +1,4 @@
-<img width="1312" height="740" alt="image" src="https://github.com/user-attachments/assets/a86d0e1a-88c2-44b9-b365-11ac2f04c0d2" /># 📊 Customer Shopping Behavior Analysis
+📊 Customer Shopping Behavior Analysis
 
 > An end-to-end data analytics project using **Python, MySQL, SQL, and Power BI** to analyze customer purchasing behavior and generate actionable business insights.
 
@@ -107,6 +107,7 @@ The project uses a retail customer shopping behavior dataset containing:
                     │ Business Insights &  │
                     │ Recommendations      │
                     └──────────────────────┘
+---
 
 🐍 1. Data Preparation & Analysis — Python
 
@@ -320,7 +321,7 @@ The project gave me hands-on exposure to how these stages connect together in a 
 
 
 📸 Dashboard Preview
-<img width="1312" height="740" alt="Screenshot 2026-08-30 112327" src="https://github.com/user-attachments/assets/a0249e50-317b-4232-846d-3b5d443b2b03" />
+<img width="1312" height="740" alt="image" src="https://github.com/user-attachments/assets/a86d0e1a-88c2-44b9-b365-11ac2f04c0d2" />#
 
 
 📚 Project Deliverables
